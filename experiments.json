@@ -1,0 +1,73 @@
+[
+  {
+    "id": 1,
+    "name": "الجزائر",
+    "plant": "tomato",
+    "plantCount": 20,
+    "models": {
+      "env": "random_forest",
+      "disease": "mobilenet",
+      "fault": "random_forest",
+      "growth": "mobilenet"
+    },
+    "start_time": "2025-08-04T07:32:50.880Z",
+    "end_time": null,
+    "events": [
+      {
+        "time": "2025-08-04T09:12:24.512426",
+        "plant": "tomato",
+        "device": "fan",
+        "action": "on",
+        "sensor_stats": null,
+        "device_status": {
+          "pump": false,
+          "fan": false
+        }
+      },
+      {
+        "time": "2025-08-04T09:12:40.801376",
+        "plant": "tomato",
+        "device": "fan",
+        "action": "off",
+        "sensor_stats": null,
+        "device_status": {
+          "pump": false,
+          "fan": false
+        }
+      }
+    ],
+    "final_yield": [
+      {
+        "metric": "yield_weight",
+        "value": "20",
+        "label": "وزن المحصول (كجم)",
+        "date": "2025-08-04T08:11:30.698Z",
+        "notes": ""
+      },
+      {
+        "metric": "yield_count",
+        "value": "244",
+        "label": "عدد الثمار",
+        "date": "2025-08-04T08:11:49.341Z",
+        "notes": ""
+      },
+      {
+        "metric": "growth_rate",
+        "value": "1",
+        "label": "معدل النمو (سم/يوم)",
+        "date": "2025-08-04T08:11:57.038Z",
+        "notes": ""
+      },
+      {
+        "metric": "faults_count",
+        "value": "0",
+        "label": "عدد الأعطال",
+        "date": "2025-08-04T08:12:11.486Z",
+        "notes": ""
+      }
+    ],
+    "notes": [
+      ""
+    ]
+  }
+]

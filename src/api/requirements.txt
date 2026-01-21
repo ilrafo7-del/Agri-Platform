@@ -1,0 +1,10 @@
+flask_cors
+flask
+pandas
+numpy
+scikit-learn
+ultralytics
+matplotlib
+pyqt5
+gunicorn
+tensorflow

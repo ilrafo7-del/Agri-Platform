@@ -1,0 +1,65 @@
+project-root/
+│
+├── data/
+│   ├── raw/
+│   │   ├── tomato_live.csv
+│   │   ├── cucumber_live.csv
+│   │   └── ...                # ملفات القيم الحية لكل نبتة
+│   ├── processed/
+│   │   ├── tomato_train.csv
+│   │   ├── cucumber_train.csv
+│   │   └── ...                # ملفات التدريب/المعالجة لكل نبتة
+│
+├── models/
+│   └── regression_model/
+│       ├── tomato_model.pkl
+│       ├── cucumber_model.pkl
+│       └── ...                # نموذج مدرب لكل نبتة
+│
+├── src/
+│   ├── api/
+│   │   └── app.py             # نقطة تشغيل Flask وتعريف الـ endpoints
+│   │
+│   ├── controllers/
+│   │   ├── prediction_controller.py
+│   │   ├── training_controller.py
+│   │   └── ...                # منطق التحكم في التنبؤ والتدريب
+│   │
+│   ├── data_preprocessing/
+│   │   ├── preprocess.py
+│   │   └── ...                # تجهيز وتنظيف البيانات
+│   │
+│   ├── inference/
+│   │   ├── predictor.py
+│   │   └── ...                # كود التنبؤ (تحميل النموذج، التنبؤ بالقيم)
+│   │
+│   ├── model_selection/
+│   │   ├── select_model.py
+│   │   └── ...                # اختيار أفضل نموذج
+│   │
+│   ├── model_training/
+│   │   ├── train.py
+│   │   └── ...                # كود تدريب النماذج وحفظها
+│   │
+│   └── utils/
+│       ├── file_utils.py
+│       ├── metrics.py
+│       └── ...                # دوال وأدوات مساعدة
+│
+├── ui/
+│   └── web_app/
+│       └── src/
+│           ├── components/
+│           │   ├── FileSelector.js
+│           │   ├── CompareLiveVsOptimal.js
+│           │   └── ...        # مكونات React
+│           ├── pages/
+│           │   ├── PredictDashboard.js
+│           │   └── ...        # صفحات React
+│           ├── App.js
+│           ├── index.js
+│           └── ...            # ملفات React الأساسية
+│
+├── requirements.txt           # متطلبات بايثون
+├── package.json               # متطلبات npm/React
+└── README.md                  # توثيق المشروع
